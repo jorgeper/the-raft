@@ -11,6 +11,6 @@ A monorepo for assorted personal projects. Each folder is its own project and ke
 | `old-stuff/` | Archive of old experiments and side projects | `jorgeper/graveyard` |
 | `archive/` | Former sandbox monorepo of personal experiments | `jorgeper/sandbox` |
 | `claude-usage-tui/` | Terminal dashboard for Claude Code usage on macOS | `jorgeper/claude-usage-tui` |
-| [afterimage/](afterimage/) | 9.5 KiB procedural Windows demoscene intro | Original project |
+| [afterimage/](afterimage/) | 22.5 KiB software-rendered Windows demoscene intro | Original project |
 
 Each project's full commit history was carried over with its files moved into its folder. Old tags are prefixed with the folder name (e.g. `packrat/v0.2.0`).
